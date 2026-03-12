@@ -1,0 +1,40 @@
+/* form page design */
+.main-form{
+    background: #3EBDEF;
+    width: 300px;
+    height: auto;
+    padding: 15px;
+    margin: 0 auto;
+    
+}
+h1{
+    text-align: center;
+}
+.main-form:hover{
+box-shadow:0px 0px 10px 0px rgb(15, 9, 9);
+}
+.std-name{
+margin: 0px 4px;
+}
+.std-roll{
+    margin:5px 14px;
+}
+.std-img{
+    margin: 10px 0px;
+}
+.std-dob{
+    margin: 5px 0px
+}
+.btn{
+    background: #000;
+    color: white;
+    padding: 5px;
+}
+.btn:hover{
+    background: blue;
+}
+
+.id-card{
+    background: #000;
+    height: 30px;
+}
